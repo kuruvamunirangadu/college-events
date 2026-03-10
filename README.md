@@ -51,8 +51,10 @@ campus_events_portal/
 - **Events Management**: Browse and search campus events
 - **Models Gallery**: View university models with like functionality
 - **Announcements**: Stay updated with campus news
+- **Clubs**: Explore and join campus clubs
 - **Authentication**: Secure JWT-based authentication
 - **Responsive UI**: Works on web, Android, and iOS
+- **Futuristic Design**: Modern gradient-based UI with glassmorphic effects
 
 ## 🛠️ Technology Stack
 
@@ -171,19 +173,28 @@ flutter run -d ios
 - `PUT /api/announcements/{id}` - Update announcement (admin)
 - `DELETE /api/announcements/{id}` - Delete announcement (admin)
 
+### Clubs
+- `GET /api/clubs` - Get all clubs
+- `GET /api/clubs/{id}` - Get club by ID
+- `POST /api/clubs` - Create club (admin)
+- `PUT /api/clubs/{id}` - Update club (admin)
+- `DELETE /api/clubs/{id}` - Delete club (admin)
+
 ## 🎨 UI Components
 
 ### Screens
-- **DashboardScreen** - Main dashboard with overview
+- **DashboardScreen** - Main dashboard with overview and stats
 - **EventsScreen** - All events with search
 - **ModelsScreen** - Models gallery with likes
 - **AnnouncementsScreen** - Announcements with filtering
+- **ClubsScreen** - Campus clubs with categories
 
 ### Widgets
-- **EventCard** - Display event information
-- **ModelCard** - Display model with like button
-- **AnnouncementCard** - Display announcement
-- **AppDrawer** - Navigation sidebar
+- **EventCard** - Display event information with gradient overlay
+- **ModelCard** - Display model with like button and glassmorphic effects
+- **AnnouncementCard** - Display announcement with category badges
+- **ClubCard** - Display club with category and member info
+- **AppDrawer** - Navigation sidebar with gradient background
 
 ## 🔐 Authentication
 
@@ -206,6 +217,8 @@ Default admin credentials (from sample data):
 - [x] Event management
 - [x] Model gallery
 - [x] Announcements
+- [x] Clubs module
+- [x] Futuristic UI design
 
 ### Phase 3 - Future Enhancements
 - [ ] Push notifications
@@ -214,7 +227,6 @@ Default admin credentials (from sample data):
 - [ ] Image upload functionality
 - [ ] Social sharing
 - [ ] Calendar integration
-- [ ] Dark mode
 - [ ] Multiple language support
 
 ## 🤝 Contributing
